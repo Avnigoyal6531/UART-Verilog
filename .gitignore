@@ -1,0 +1,25 @@
+# Vivado project and generated folders
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/
+*.xpr
+
+# Vivado logs and temporary files
+*.jou
+*.log
+*.str
+*.pb
+*.wdb
+*.wcfg
+*.backup
+*.tmp
+
+# Accidental text files
+module tb_uart_tx*.txt
+
+# Operating system files
+.DS_Store
+Thumbs.db
